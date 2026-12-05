@@ -1,0 +1,15 @@
+{
+  "name": "my-youtube-player",
+  "version": "1.0.0",
+  "description": "Private YouTube audio player for Alexa",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.39.0",
+    "@distube/ytdl-core": "^4.16.12",
+    "yt-search": "^2.13.1"
+  }
+}
